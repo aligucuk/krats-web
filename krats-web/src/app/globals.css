@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tasarım tokenları */
+:root {
+  --bg: 249 250 251;
+  --fg: 17 24 39;
+  --muted: 107 114 128;
+  --card: 255 255 255;
+  --border: 229 231 235;
+
+  --primary: 37 99 235;
+  --secondary: 16 185 129;
+  --accent: 139 92 246;
+  --danger: 239 68 68;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--fg));
+}
